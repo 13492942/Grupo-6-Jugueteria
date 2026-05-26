@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inicio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif; 
+        }
+
+        body {
+            background-color: #fdfdfd;
+            color: #333333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .contenedor {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(to right, #c62828, #e53935);
+            color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        header .logo {
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .menu {
+            list-style: none;
+            display: flex;
+            gap: 12px; 
+        }
+
+        .menu li {
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: bold;
+            padding: 10px 20px;
+            display: inline-block;
+            border-radius: 20px; 
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .menu li:hover {
+            transform: scale(1.05);
+        }
+
+        .menu li:nth-child(1) { 
+            background-color: #fbc02d; 
+            color: #333; 
+        }
+        
+        .menu li:nth-child(2) { 
+            background-color: #4caf50; 
+        }
+        
+        .menu li:nth-child(3) { 
+            background-color: #2196f3; 
+        }
+        
+        .menu li:nth-child(4) { 
+            background-color: #9c27b0; 
+        }
+
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://img.freepik.com/fotos-premium/coleccion-juguetes-aislado-sobre-fondo_488220-54850.jpg?w=2000');
+            background-size: cover;      
+            background-position: center;   
+            background-repeat: no-repeat;  
+            color: #ffffff;                
+            text-align: center;
+            padding: 80px 20px;           
+        }
+
+        .hero h1 {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 25px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn-accion {
+            background-color: #fbc02d; 
+            color: #333;
+            padding: 12px 25px;
+            font-weight: bold;
+            border: 2px solid #ffffff;
+            border-radius: 25px; 
+            display: inline-block;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn-accion:hover {
+            background-color: #ffffff;
+            color: #fbc02d;
+            border: 2px solid #fbc02d;
+            transform: scale(1.05);
+        }
+
+        .destacados h2 {
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 30px;
+            color: #2f3542;
+        }
+
+        .grid-categorias {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .tarjeta-categoria {
+            background-color: #ffffff;
+            padding: 20px;
+            flex: 1;
+            min-width: 250px;
+            border-radius: 15px; 
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .grid-categorias .tarjeta-categoria:nth-child(1) { 
+            border: 3px solid #4caf50; 
+        }
+        
+        .grid-categorias .tarjeta-categoria:nth-child(1) h3 { 
+            color: #4caf50; 
+            margin-bottom: 10px; 
+        }
+
+        .grid-categorias .tarjeta-categoria:nth-child(2) { 
+            border: 3px solid #ff7f50; 
+        }
+        
+        .grid-categorias .tarjeta-categoria:nth-child(2) h3 { 
+            color: #ff7f50; 
+            margin-bottom: 10px; 
+        }
+
+        .grid-categorias .tarjeta-categoria:nth-child(3) { 
+            border: 3px solid #2196f3; 
+        }
+        
+        .grid-categorias .tarjeta-categoria:nth-child(3) h3 { 
+            color: #2196f3; 
+            margin-bottom: 10px; 
+        }
+
+        .tarjeta-categoria p {
+            color: #555555;
+            font-size: 15px;
+        }
+
+        footer {
+            background-color: #333;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            margin-top: auto;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .menu {
+                flex-direction: column;
+                text-align: center;
+                width: 100%;
+                gap: 8px;
+            }
+
+            .grid-categorias {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Fábrica de Sonrisas 🧸</div>
+        <nav>
+            <ul class="menu">
+                <li onclick="window.location.href='index.html'">Inicio</li>
+                <li onclick="window.location.href='productos.html'">Productos</li>
+                <li onclick="window.location.href='ofertas.html'">Ofertas 🔥</li>
+                <li onclick="window.location.href='contacto.html'">Contacto</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-contenido">
+                <h1>Donde la imaginación cobra vida</h1>
+                <p>Descubre nuestra colección exclusiva de juguetes educativos, bloques de construcción y peluches diseñados para hacer brillar la creatividad de los más pequeños.</p>
+                <a href="productos.html" class="btn-accion">Ver Catálogo</a>
+            </div>
+        </section>
+
+        <section class="destacados contenedor">
+            <h2>Categorías Favoritas</h2>
+            <div class="grid-categorias">
+                <div class="tarjeta-categoria">
+                    <h3>Madera & Aprendizaje</h3>
+                    <p>Juguetes ecológicos que estimulan el desarrollo motriz.</p>
+                </div>
+                <div class="tarjeta-categoria">
+                    <h3>Acción & Aventuras</h3>
+                    <p>Figuras y bloques para construir grandes historias.</p>
+                </div>
+                <div class="tarjeta-categoria">
+                    <h3>Peluches & Más</h3>
+                    <p>Compañeros suaves y amigables para todas las edades.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Fábrica de Sonrisas</p>
+    </footer>
+
+</body>
+</html>
